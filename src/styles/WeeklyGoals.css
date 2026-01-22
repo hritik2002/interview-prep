@@ -1,0 +1,85 @@
+.weekly-goals-container {
+  display: grid;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.weekly-goal-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-left: 5px solid #6366f1;
+  transition: all 0.3s;
+}
+
+.weekly-goal-card:hover {
+  transform: translateX(5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.weekly-goal-card.completed {
+  border-left-color: #10b981;
+  background: linear-gradient(to right, rgba(16, 185, 129, 0.1), white);
+}
+
+.weekly-goal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.weekly-goal-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.weekly-goal-reward {
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.weekly-goal-desc {
+  color: #6b7280;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+.weekly-goal-progress-bar {
+  height: 10px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.weekly-goal-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.weekly-goal-progress-fill.completed {
+  background: linear-gradient(90deg, #10b981, #059669);
+}
+
+.weekly-goal-progress-text {
+  font-size: 0.9rem;
+  color: #4b5563;
+  font-weight: 600;
+  text-align: right;
+}
+
+.weekly-goal-completed-badge {
+  color: #10b981;
+  font-weight: 700;
+  margin-left: 10px;
+}
+
